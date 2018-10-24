@@ -1,3 +1,5 @@
+(Contributed by @evertonstz)
+
 If you have a distro that uses systemd (like Ubuntu), you can make yt2pod work as a daemon.
 
 First, create a systemd service file by running:
