@@ -6,7 +6,7 @@ First, create a systemd service file by running:
 `sudo nano /etc/systemd/system/yt2pod.service`
 
 Use the following template:
-```
+```ini
 Description=Podcast Daemon
 After=network.target
 
