@@ -6,7 +6,7 @@ It assumes a user called yt2pod has already been created (`adduser yt2pod`).
 #!/sbin/openrc-run
 
 APP_USER="$RC_SVCNAME"
-APP_DIR="/home/$APP_USER/app"
+APP_DIR="/home/$APP_USER"
 
 BINARY="$APP_DIR/$RC_SVCNAME"
 BINARY_ARGS="-syslog -dataclean"
